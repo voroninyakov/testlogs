@@ -45,7 +45,7 @@ class LogTable:
                     dt[line[self.order_index]] = new_line
         for k, j in dt.items():
             for f in j:
-                if len(self.fields[list(self.fields)[j.index(f)]]) > 2:
+                if dt_counts[k] > 1 and len(self.fields[list(self.fields)[j.index(f)]]) > 2:
                     func = self.fields[list(self.fields)[j.index(f)]][2]
                     j[j.index(f)] = func(j[j.index(f)], dt_counts, dt, k)
         return dt, dt_counts

@@ -10,6 +10,8 @@ def start():
     parser.add_argument('--report')
     args = parser.parse_args()
     log_table = LogTable(args.file, get_logs, response_time=("response_time", sum, avgs))
+    if args.report:
+        print(args.report)
     print(log_table)
 
 

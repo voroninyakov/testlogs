@@ -1,0 +1,9 @@
+{"@timestamp": "2025-06-28T06:37:55+00:00", "status": 200, "url": "/api/homeworks/...", "request_method": "GET", "response_time": 0.144, "http_user_agent": "..."}
+{"@timestamp": "2025-06-28T06:37:55+00:00", "status": 200, "url": "/api/homeworks/...", "request_method": "GET", "response_time": 0.144, "http_user_agent": "..."}
+{"@timestamp": "2025-06-28T06:37:55+00:00", "status": 200, "url": "/api/homeworks/...", "request_method": "GET", "response_time": 0.144, "http_user_agent": "..."}
+{"@timestamp": "2025-06-28T06:37:57+00:00", "status": 200, "url": "/api/context/...", "request_method": "GET", "response_time": 0.032, "http_user_agent": "..."}
+{"@timestamp": "2025-06-28T06:37:57+00:00", "status": 200, "url": "/api/homeworks/...", "request_method": "GET", "response_time": 0.176, "http_user_agent": "..."}
+{"@timestamp": "2025-06-28T06:37:57+00:00", "status": 200, "url": "/api/homeworks/...", "request_method": "GET", "response_time": 0.196, "http_user_agent": "..."}
+{"@timestamp": "2025-06-28T06:37:57+00:00", "status": 200, "url": "/api/homeworks/...", "request_method": "GET", "response_time": 0.196, "http_user_agent": "..."}
+{"@timestamp": "2025-06-28T06:37:57+00:00", "status": 200, "url": "/api/homeworks/...", "request_method": "GET", "response_time": 0.192, "http_user_agent": "..."}
+{"@timestamp": "2025-06-28T06:37:57+00:00", "status": 200, "url": "/api/homeworks/...", "request_method": "GET", "response_time": 0.196, "http_user_agent": "..."}
